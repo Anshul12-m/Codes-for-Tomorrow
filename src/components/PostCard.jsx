@@ -14,6 +14,8 @@ const PostCard = ({ post }) => {
 
       <h2 className="font-bold text-lg mb-2">{post.title}</h2>
       <p className="text-gray-600 text-sm">{post.body}</p>
+      <img src={`https://picsum.photos/600/400?random=${post.id}`} alt="post" 
+      className="w-full h-40 object-cover rounded-lg mb-1 mt-4"/>
     </div>
   );
 };
